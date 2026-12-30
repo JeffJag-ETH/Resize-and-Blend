@@ -31,5 +31,15 @@ Use the included workflow json if you wish.
 - Blending_Mode: The blending mode to use
 - Blend_Percentage: The percentage of blending to apply
 
+## Notes
+
+- **Installed before December 30, 2026?** ComfyUI needs a file named `__init__.py` to load this node, but it was originally uploaded as `init.py`. Run `git pull` in the node's folder, or rename the file yourself, then restart ComfyUI.
+- The `add` mode currently does a normal blend, not an additive one.
+- Only the first image in a batch is processed.
+
+## Example use
+
+Overlay generated noise on a rough image before another model refines it. This gives the next model more texture to work with. Settings to start from: `overlay` mode, `lanczos` resampling, supersampling off, and a blend of 0.11 to 0.16.
+
 ## License
 GNU GENERAL PUBLIC LICENSE - Version 3, 29 June 2007
