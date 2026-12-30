@@ -42,4 +42,6 @@ Use the included workflow json if you wish.
 Overlay generated noise on a rough image before another model refines it. This gives the next model more texture to work with. Settings to start from: `overlay` mode, `lanczos` resampling, supersampling off, and a blend of 0.11 to 0.16.
 
 ## License
-GNU GENERAL PUBLIC LICENSE - Version 3, 29 June 2007
+MIT License, Copyright (c) 2024 JeffJag. See [LICENSE](LICENSE).
+
+With credit to WAS Node Suite, Copyright (c) 2023 Jordan Thompson (WASasquatch), also under the MIT License.
